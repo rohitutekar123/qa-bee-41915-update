@@ -1,0 +1,27 @@
+schema: bee/v1
+name: qa_settings_bee
+display_name: QA Settings Bee
+version: 1.0.0
+description: Temporary QA pack for nudgebee #44480. Reports the settings its run received.
+author: { name: Nudgebee }
+
+install:
+  account_types: [k8s]
+  scope: [namespaces]
+
+integrations: []
+
+settings:
+  greeting:
+    type: string
+    title: Greeting word
+    description: A word the run reports back.
+    default: hello
+
+output:
+  verdict: { enum: [reported] }
+
+budget:
+  max_tokens_per_run: 30000
+  max_runs_per_day: 5
+  timeout: 5m
