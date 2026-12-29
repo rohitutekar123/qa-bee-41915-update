@@ -17,7 +17,7 @@ settings:
     title: Greeting word
     description: A word the run reports back.
     default: hello
- extra_note:
+  extra_note:
     type: string
     title: Extra note
     description: Added in 1.1.0 to check that an updated task agent can take a new setting.
