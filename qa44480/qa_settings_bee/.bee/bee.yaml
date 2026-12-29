@@ -1,7 +1,7 @@
 schema: bee/v1
 name: qa_settings_bee
 display_name: QA Settings Bee
-version: 1.3.0
+version: 1.4.0
 description: Temporary QA pack for nudgebee #44480. Reports the settings its run received.
 author: { name: Nudgebee }
 

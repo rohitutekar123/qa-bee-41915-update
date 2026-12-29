@@ -1,7 +1,3 @@
 triggers:
-  - type: event
-    params:
-      event_type: [qa_settings_bee_never_fires]
-      on: event.created
-    dedupe: "{{ event.cluster }}/{{ event.subject_namespace }}"
-    window: 6h
+  - type: schedule
+    params: { cron: "0 6 * * *" }
