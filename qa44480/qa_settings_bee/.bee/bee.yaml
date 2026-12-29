@@ -1,7 +1,7 @@
 schema: bee/v1
 name: qa_settings_bee
 display_name: QA Settings Bee
-version: 1.1.0
+version: 1.2.0
 description: Temporary QA pack for nudgebee #44480. Reports the settings its run received.
 author: { name: Nudgebee }
 
@@ -17,7 +17,7 @@ settings:
     title: Greeting word
     description: A word the run reports back.
     default: hello
-  extra_note:
+ extra_note:
     type: string
     title: Extra note
     description: Added in 1.1.0 to check that an updated task agent can take a new setting.
@@ -26,6 +26,6 @@ output:
   verdict: { enum: [reported] }
 
 budget:
-  max_tokens_per_run: 30000
+  max_tokens_per_run: 150000
   max_runs_per_day: 5
-  timeout: 5m
+  timeout: 10m
